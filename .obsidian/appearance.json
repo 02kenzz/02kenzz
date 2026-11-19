@@ -1,0 +1,7 @@
+{
+  "showRibbon": true,
+  "cssTheme": "Obsidian Nord",
+  "enabledCssSnippets": [
+    "graph-styler-candy"
+  ]
+}
