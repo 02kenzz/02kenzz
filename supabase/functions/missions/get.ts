@@ -50,8 +50,9 @@ serve(async (req) => {
       headers: { ...corsHeaders, 'Content-Type': 'application/json' },
     })
   } catch (e) {
+    const status = e instanceof Error && e.name === 'AuthError' ? 401 : 400
     return new Response(JSON.stringify({ error: e.message }), {
-      status: 400,
+      status,
       headers: { ...corsHeaders, 'Content-Type': 'application/json' },
     })
   }

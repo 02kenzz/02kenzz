@@ -14,6 +14,10 @@ export function getSupabaseClient(req: Request) {
 export async function verifyAuth(req: Request) {
   const supabase = getSupabaseClient(req)
   const { data: { user }, error } = await supabase.auth.getUser()
-  if (error || !user) throw new Error('Unauthorized')
+  if (error || !user) {
+    const err = new Error('Unauthorized')
+    err.name = 'AuthError'
+    throw err
+  }
   return { supabase, user }
 }
