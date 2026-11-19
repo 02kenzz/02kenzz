@@ -3,6 +3,7 @@ import { useThree } from '@react-three/fiber'
 import { PointerLockControls } from '@react-three/drei'
 import { useDeviceStore } from '@/store/useDeviceStore'
 import { useUIStore } from '@/store/useUIStore'
+import { useTouchControls } from '@/hooks/useTouchControls'
 import * as THREE from 'three'
 
 export function CameraControls() {
@@ -12,6 +13,9 @@ export function CameraControls() {
   const mobileMode = useUIStore((s) => s.mobileMode)
   const selectDevice = useDeviceStore((s) => s.selectDevice)
   const startLerp = useDeviceStore((s) => s.startLerp)
+
+  // Touch controls for mobile
+  useTouchControls()
 
   useEffect(() => {
     const controls = controlsRef.current
@@ -37,11 +41,13 @@ export function CameraControls() {
     }
   }, [gl, isLerping, mobileMode])
 
-  // Handle device click/tap for raycast
+  // Handle device click for raycast (desktop only)
   useEffect(() => {
+    if (mobileMode) return
+
     const canvas = gl.domElement
     const onPointerDown = (event: PointerEvent) => {
-      if (isLerping || mobileMode) return
+      if (isLerping) return
 
       const rect = canvas.getBoundingClientRect()
       const mouse = new THREE.Vector2(
