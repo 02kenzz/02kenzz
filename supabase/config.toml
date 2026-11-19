@@ -1,0 +1,27 @@
+project_id = "juego-web"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+
+[auth]
+enabled = true
+port = 54323
+jwt_expiry = 3600
+refresh_token_rotation_enabled = true
+reuse_interval = 10
+
+[functions]
+enabled = true
+port = 54324
+verify_jwt = true
+
+[realtime]
+enabled = true
+port = 54325
+
+[storage]
+enabled = false
