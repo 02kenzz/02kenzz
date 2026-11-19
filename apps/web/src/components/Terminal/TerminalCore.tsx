@@ -77,7 +77,7 @@ export const TerminalCore = forwardRef<TerminalCoreRef, TerminalCoreProps>((prop
     }
   }, [props.style?.width, props.style?.height])
 
-  return <div ref={terminalRef} {...props} />
+  return <div ref={terminalRef} data-testid="terminal-container" {...props} />
 })
 
 TerminalCore.displayName = 'TerminalCore'
