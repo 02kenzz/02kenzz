@@ -11,3 +11,6 @@ coverage
 .turbo
 .supabase
 *.tsbuildinfo
+# Claude/Obsidian config
+.claude/
+claude/
