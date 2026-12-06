@@ -1,12 +1,3 @@
----
-type: note
-date: 2026-12-06
-tags:
-  - profile
-  - github
-ai-first: true
----
-
 # 02k3nzz
 
 <img src="assets/banner.svg" alt="Banner" width="100%">
