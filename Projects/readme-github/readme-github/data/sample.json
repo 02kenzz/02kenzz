@@ -1,0 +1,280 @@
+{
+ "user": "02kenzz",
+ "name": "02kenzz",
+ "bio": "Estudiante de SMR. Aprendiendo ciberseguridad y programacion.",
+ "followers": 0,
+ "public_repos": 3,
+ "stars": 0,
+ "stats": {
+  "commits": 3,
+  "prs": 0,
+  "stars": 0,
+  "best_streak": 2
+ },
+ "projects": [
+  {
+   "name": "WexoOptimizer",
+   "description": "Windows system control center - diagnose, optimize, monitor. Every change is atomic, reversible and logged.",
+   "stars": 0,
+   "language": "Rust"
+  },
+  {
+   "name": "WiwiMotion-Studio",
+   "description": "WiwiMotion Studio is a project I created in my free time just for fun and to improve my programming skills.",
+   "stars": 3,
+   "language": "TypeScript"
+  },
+  {
+   "name": "learn-to-hack",
+   "description": null,
+   "stars": 0,
+   "language": null
+  }
+ ],
+ "calendar": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   8
+  ],
+  [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   8,
+   0,
+   8
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   5,
+   0,
+   8
+  ],
+  [
+   5,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   5,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   2
+  ],
+  [
+   0,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   1,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "best": 2,
+  "year": 6
+ },
+ "commits": [
+  "e1f2a3b feat: pixel art shelves",
+  "c4d5e6f refactor: desk layout",
+  "a9b8c7d feat: cat animation"
+ ]
+}
