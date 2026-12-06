@@ -1,3 +1,0 @@
-d8176be Initial commit
-9ca49ea Revise README with personal intro and tech stack
-62e5e4c Initial commit
