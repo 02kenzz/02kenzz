@@ -1,3 +1,8 @@
-d8176be Initial commit
-9ca49ea Revise README with personal intro and tech stack
-62e5e4c Initial commit
+6a51a9a Add GitHub Actions workflow for README updates
+f4e57c3 chore: código completo (workflow ya está en GitHub)
+f7cbf97 chore: código completo + workflow
+beaa451 Update GitHub Actions workflow to find build_all.py
+3635f01 Remove commented cache line from workflow
+b5b987c Update GitHub Actions workflow for README updates
+5215a0b Fix comment in workflow YAML file
+3432fda Comment out cache line in workflow for Python setup
