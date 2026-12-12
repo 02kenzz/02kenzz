@@ -13,16 +13,16 @@
  },
  "projects": [
   {
-   "name": "mi-portfoli",
-   "description": null,
-   "stars": 0,
-   "language": "JavaScript"
-  },
-  {
    "name": "02kenzz",
    "description": null,
    "stars": 0,
    "language": "HTML"
+  },
+  {
+   "name": "mi-portfoli",
+   "description": null,
+   "stars": 0,
+   "language": "JavaScript"
   },
   {
    "name": "WexoOptimizer",
@@ -270,7 +270,7 @@
    2,
    0,
    2,
-   null
+   0
   ]
  ],
  "streak": {
